@@ -7,6 +7,8 @@ An MCP server that lets you schedule reminders inside an OpenCode TUI session. W
 
 Think of it as a polling thread that pokes you (or the agent) at a scheduled time.
 
+> **🔗 Companion project:** [**opencode-asynchronous-research-orchestrator**](https://github.com/J-Oe-2/opencode-asynchronous-research-orchestrator) — an async web-research MCP that pairs naturally with this one. Cron-trigger gives you the scheduling primitive; the research orchestrator gives you a long-running task to schedule. Together they turn OpenCode into a true autonomous-loop environment.
+
 > **TUI-only.** This works by driving OpenCode's `/tui/*` endpoints. It does **not** work with `opencode serve` alone or the OpenCode Web UI — those don't have a TUI client to inject into.
 
 ---
